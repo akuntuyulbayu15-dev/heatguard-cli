@@ -1,0 +1,6 @@
+temp_c,humidity,activity,acclimatized
+28,65,light,true
+30,70,moderate,true
+32,75,moderate,false
+35,60,heavy,true
+38,45,heavy,false
